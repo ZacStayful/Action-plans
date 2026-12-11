@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jagjit Singh Ubhi — Your Derby property income plan | Stayful</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#f0ede8;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:#2b2b2b;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 120px}
+.hero{background:linear-gradient(140deg,#2a3f26 0%,#3d5c38 45%,#5d8156 100%);color:#fff;border-radius:0 0 24px 24px;margin-bottom:32px;overflow:hidden}
+.hbody{padding:22px 22px 24px}
+.brandr{text-align:right;opacity:.65}.brandr b{display:block;font-size:16px}.brandr small{font-size:10.5px;letter-spacing:.12em}
+.eyebrow2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:8px}
+.loc{font-size:14px;margin-bottom:4px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid rgba(255,255,255,0.12)}
+.logo-pill{background:white;border-radius:10px;padding:6px 12px;display:inline-block}
+.logo-pill img{height:38px;display:block}
+.prep{font-size:14px;margin-bottom:12px;opacity:.95}
+.hero h1{font-size:32px;line-height:1.18;font-weight:800;margin-bottom:10px}
+.hero .sub{font-size:15px;opacity:.92;margin-bottom:16px;max-width:640px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px;border-top:1px solid rgba(255,255,255,0.1)}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 12px;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:14px}
+.stat .v{font-size:28px;font-weight:700}
+.stat .l{font-size:12.5px;opacity:.9}
+.progress{background:#233620;color:#fff;border-radius:12px;margin:14px 0;padding:14px 10px;display:flex;justify-content:space-between;gap:4px;overflow-x:auto}
+.pstep{flex:1;min-width:84px;text-align:center;font-size:12px;opacity:.45}
+.pstep .dot{width:26px;height:26px;border-radius:50%;margin:0 auto 5px;border:2px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-size:13px}
+.pstep.done{opacity:1}.pstep.done .dot{background:#fff;color:#2a3f26;font-weight:700;border-color:#fff}
+.pstep.cur{opacity:1}.pstep.cur .dot{background:rgba(255,255,255,.35);border-color:#fff}
+.card{background:#fff;border:1px solid #e8e4de;border-radius:14px;padding:20px;margin:14px 0}
+.card h2{font-size:21px;color:#2a3f26;margin-bottom:4px}
+.card h3{font-size:16px;color:#2a3f26;margin:0 0 6px}
+.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#5d8156;font-weight:700;margin-bottom:4px}
+.lead{color:#555;font-size:14.5px;margin-bottom:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.proj{border:1px solid #e8e4de;border-radius:12px;padding:16px}
+.proj.y2{border-color:#5d8156;background:#f4f8f2}
+.proj .tag{font-size:12px;font-weight:700;color:#5d8156;text-transform:uppercase;letter-spacing:.06em}
+.proj .big{font-size:32px;font-weight:700;color:#2a3f26;margin:4px 0}
+.proj .row{display:flex;justify-content:space-between;font-size:14px;padding:4px 0;border-top:1px dashed #e0dcd4}
+.note{font-size:12.5px;color:#777;margin-top:8px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:6px}
+.phase{border-left:4px solid #5d8156;background:#f7f5f1;border-radius:8px;padding:12px}
+.phase b{display:block;color:#2a3f26}.phase .r{font-size:12px;color:#777}.phase .n{font-size:18px;font-weight:700;color:#3d5c38;margin:4px 0}
+.chart{position:relative;margin-top:10px;padding:0 4px}
+.plot{position:relative;height:200px;display:flex;align-items:flex-end;gap:6px;border-bottom:2px solid #d8d3c8}
+.bcol{flex:1;display:flex;flex-direction:column;align-items:center}
+.bpair{display:flex;align-items:flex-end;gap:2px;height:200px;width:100%;justify-content:center}
+.bar{width:42%;border-radius:4px 4px 0 0}
+.bar.y1{opacity:.45}
+.bar.peak{background:#2a3f26}.bar.shoulder{background:#5d8156}.bar.low{background:#a9c5a2}
+.blab{position:absolute;bottom:-22px;font-size:11px;color:#666}
+.bcol{position:relative}
+.ltl{position:absolute;left:0;right:0;border-top:2px dashed #c0392b;pointer-events:none}
+.ltl span{position:absolute;right:0;top:-18px;font-size:11px;color:#c0392b;background:#fff;padding:0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#666;margin:34px 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{background:#f0ede8;text-align:left;padding:8px 8px;font-size:12px;color:#555}
+td{padding:7px 8px;border-bottom:1px solid #eee}
+tr.tot td{font-weight:700;background:#f4f8f2;border-top:2px solid #5d8156}
+.tblwrap{overflow-x:auto}
+.badge{font-size:11px;padding:2px 8px;border-radius:999px;font-weight:600}
+.b-peak{background:#2a3f26;color:#fff}.b-sh{background:#5d8156;color:#fff}.b-low{background:#dbe8d7;color:#2a3f26}
+.pos{color:#2e7d32}.neg{color:#c0392b}
+.disc{font-size:12px;color:#777;margin-top:10px}
+.qblock{background:#f4f8f2;border:2px solid #5d8156;border-radius:14px;padding:18px;margin:16px 0}
+.qblock .q{font-weight:700;color:#2a3f26;font-size:17px;margin-bottom:10px}
+.qbtn{display:block;width:100%;text-align:left;background:#fff;border:2px solid #cfe0ca;border-radius:10px;padding:12px 14px;margin:8px 0;font-size:15px;cursor:pointer;font-family:inherit;color:#2b2b2b}
+.qbtn:hover{border-color:#5d8156}
+.qbtn.sel{background:#5d8156;color:#fff;border-color:#5d8156}
+.qbtn.sel::after{content:" ✓";font-weight:700}
+.qblock.done .qbtn:not(.sel){opacity:.55}
+.qblock.done .qbtn{pointer-events:none}
+.lockbar{background:#e9e5dc;border:1px dashed #b9b2a2;border-radius:12px;text-align:center;padding:16px;color:#6b6556;font-size:14px;margin:10px 0}
+.hidden-sec{display:none}
+.cmp td:nth-child(n+2){text-align:right}
+.cmp tr.win td{background:#e7f1e3;font-weight:700}
+.winbar{background:#2a3f26;color:#fff;border-radius:12px;padding:14px;text-align:center;margin-top:12px}
+.winbar b{font-size:24px}
+.be{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:10px}
+.bepill{background:#f4f8f2;border:1px solid #cfe0ca;border-radius:10px;padding:8px;text-align:center;font-size:12px}
+.bepill .bm{font-weight:700;color:#2a3f26}.bepill .bv{font-size:15px;font-weight:700}
+.bebig{font-size:34px;font-weight:700;color:#2a3f26}
+.bar-prog{height:12px;background:#e6e1d6;border-radius:99px;overflow:hidden;margin:8px 0}
+.bar-prog div{height:100%;background:#5d8156}
+.drivers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.drv{border:1px solid #e8e4de;border-radius:12px;padding:14px;background:#fff}
+.drv .ic{font-size:24px}.drv b{display:block;color:#2a3f26;margin:4px 0}.drv p{font-size:13.5px;color:#555}
+.callout{background:#fff7e6;border-left:4px solid #e0a100;border-radius:8px;padding:12px;font-size:13.5px;margin-top:12px}
+.cs-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.cs{border:1px solid #e8e4de;border-radius:12px;padding:14px}
+.cs-top{display:flex;justify-content:space-between;gap:8px}
+.cs-n{font-weight:700;color:#2a3f26}.cs-l{font-size:12.5px;color:#777}
+.yr{background:#f0ede8;font-size:11px;border-radius:999px;padding:3px 9px;height:fit-content;white-space:nowrap}
+.cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;font-size:13px}
+.cs-grid span{display:block;color:#777;font-size:11.5px}
+.btn-sm{display:inline-block;background:#5d8156;color:#fff;text-decoration:none;border-radius:8px;padding:7px 12px;font-size:13px}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.ico{display:flex;gap:10px;align-items:flex-start;border:1px solid #e8e4de;border-radius:10px;padding:10px}
+.ico .e{font-size:22px}.ico b{display:block;font-size:14px;color:#2a3f26}.ico span{font-size:12.5px;color:#666}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:#f0ede8;border-radius:999px;padding:5px 12px;font-size:13px}
+.plat{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.plat span{background:#2a3f26;color:#fff;border-radius:8px;padding:4px 10px;font-size:12.5px}
+.touch{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.touch div{border:1px solid #e8e4de;border-radius:10px;padding:10px;font-size:13px}
+.touch b{display:block;color:#2a3f26}
+.links3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.links3 a{display:block;text-decoration:none;color:inherit;border:1px solid #cfe0ca;border-radius:12px;padding:14px;background:#f4f8f2}
+.links3 a b{display:block;color:#2a3f26;margin-bottom:4px}.links3 a span{font-size:12.5px;color:#555}
+.cta{display:inline-block;background:#5d8156;color:#fff;text-decoration:none;font-weight:600;border-radius:10px;padding:12px 18px;margin:6px 8px 6px 0}
+.cta.alt{background:#fff;color:#2a3f26;border:2px solid #5d8156}
+.faq{border:1px solid #e8e4de;border-radius:10px;margin:8px 0;overflow:hidden}
+.faq-q{width:100%;background:#fff;border:none;text-align:left;padding:13px 14px;font-size:14.5px;font-weight:600;color:#2a3f26;cursor:pointer;display:flex;justify-content:space-between;gap:12px;font-family:inherit}
+.faq-q i{font-style:normal;font-size:20px;color:#5d8156}
+.faq-a{display:none;padding:0 14px 14px;font-size:14px;color:#444}
+.faq.open .faq-a{display:block}
+.urg{background:linear-gradient(140deg,#2a3f26,#5d8156);color:#fff;border-radius:14px;padding:20px;margin:14px 0}
+.urg h2{color:#fff}
+.urg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.urg-grid div{background:rgba(255,255,255,.14);border-radius:10px;padding:12px}
+.urg-grid b{font-size:22px;display:block}.urg-grid span{font-size:12.5px;opacity:.9}
+.tl{margin-top:8px}
+.tl .st{display:flex;gap:12px;padding:10px 0;border-left:3px solid #cfe0ca;margin-left:14px;padding-left:18px;position:relative}
+.tl .st::before{content:attr(data-n);position:absolute;left:-15px;top:8px;width:27px;height:27px;border-radius:50%;background:#5d8156;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.tl .st.mute::before{background:#b9b2a2}.tl .st.mute{opacity:.7}
+.tl .st b{display:block;color:#2a3f26}.tl .st span{font-size:13px;color:#666}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.doc{border:1px solid #e8e4de;border-radius:10px;padding:12px}
+.doc b{display:block;color:#2a3f26}.doc span{font-size:13px;color:#666}
+.thanks{display:none;background:#e7f1e3;border:2px solid #5d8156;border-radius:14px;padding:18px;font-size:16px;color:#2a3f26;margin:14px 0}
+footer{text-align:center;font-size:12.5px;color:#777;padding:26px 10px}
+#lucy{position:fixed;bottom:24px;left:24px;background:#5d8156;color:white;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,0.2);z-index:9999;display:flex;align-items:center;gap:8px}
+#vo{position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;align-items:center;gap:8px;background:#2a3f26;color:#fff;border:none;border-radius:999px;padding:12px 18px;font-size:14px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);font-family:inherit}
+@media(max-width:560px){.hero h1{font-size:26px}#lucy{padding:10px 14px;font-size:13px}}
+</style></head><body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="topbar"><div class="logo-pill"><img alt="Stayful" src="data:image/jpeg;base64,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D/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYCnRVz+y7z/nj/AOPD/Gj+y7z/AJ4/+PD/ABo5X2Ap0Vc/su8/54/+PD/Gj+y7z/nj/wCPD/GjlfYDoqKKK6hhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf/2Q=="></div><div class="brandr"><b>Stayful</b><small>SHORT-LET MANAGEMENT</small></div></div>
+  <div class="hbody">
+    <div class="eyebrow2">Income Action Plan · Confidential</div>
+    <h1>Your 4-bed house on Glendon Road, Derby, as a managed short let</h1>
+    <div class="loc">📍 14 Glendon Road, Derby, DE24 3LT</div>
+    <div class="prep">Prepared exclusively for <b>Jagjit Singh Ubhi</b> · 11 December 2026</div>
+    <p class="sub">Everything from our call on 11 December: the income picture, how it compares with the £1,450/month you currently receive in rent, how Stayful handles the day-to-day so you don't need to travel to Derby, and straight answers to your questions.</p>
+    <div class="stats">
+      <div class="stat"><div class="v">£22,293</div><div class="l">Year 1 net to you (conservative, 80% of run rate)</div></div>
+      <div class="stat"><div class="v">£27,866</div><div class="l">Year 2+ net to you, full run rate</div></div>
+      <div class="stat"><div class="v">+130%</div><div class="l">Year 2+ net vs current long-let net of ~£12,118/year</div></div>
+    </div>
+  </div>
+  <div class="pills"><span class="pill">🛏️ 4 beds</span><span class="pill">🏠 House</span><span class="pill">🔑 Mortgaged — remortgaging Jan 2027</span><span class="pill">📅 Prepared 11 Dec 2026</span></div>
+</div>
+
+<div class="progress">
+  <div class="pstep done"><div class="dot">✓</div>Enquiry</div>
+  <div class="pstep done"><div class="dot">✓</div>Web Meeting</div>
+  <div class="pstep cur"><div class="dot">●</div>Documents Sent</div>
+  <div class="pstep"><div class="dot">4</div>Agreement</div>
+  <div class="pstep"><div class="dot">5</div>Setup</div>
+  <div class="pstep"><div class="dot">6</div>Live</div>
+</div>
+
+<!-- SECTION 1 -->
+<section id="s1">
+<div class="card">
+<div class="eyebrow">Section 1 of 4</div><h2>Your income picture</h2>
+<p class="lead">Net figures are what is left for you after all platform fees, management, cleaning and operational costs — before your mortgage and bills.</p>
+<div class="two">
+  <div class="proj">
+    <div class="tag">Year 1 · Conservative</div>
+    <div class="big">£22,293</div>
+    <div class="row"><span>Gross bookings</span><b>£42,871</b></div>
+    <div class="row"><span>After all platform fees, management, cleaning and operational costs</span><b>−</b></div>
+    <div class="row"><span>Net to you</span><b>£22,293</b></div>
+    <div class="row"><span>Monthly average</span><b>£1,858</b></div>
+    <p class="note">Year 1 is set at 80% of full run rate while the first reviews build. Your average monthly net of £1,858 comfortably covers your combined mortgage and bills obligation of ~£1,200/month.</p>
+  </div>
+  <div class="proj y2">
+    <div class="tag">Year 2+ · Full run rate</div>
+    <div class="big">£27,866</div>
+    <div class="row"><span>Gross bookings</span><b>£53,589</b></div>
+    <div class="row"><span>After all platform fees, management, cleaning and operational costs</span><b>−</b></div>
+    <div class="row"><span>Net to you</span><b>£27,866</b></div>
+    <div class="row"><span>Monthly average</span><b>£2,322</b></div>
+    <p class="note">Based on comparable active short-let properties within a 5km radius of Glendon Road — real data, not hypothetical. 56% occupancy at an average daily rate of £262.</p>
+  </div>
+</div>
+<p class="note">"After all platform fees, management, cleaning and operational costs" covers Airbnb/platform commission, Stayful's management fee, and the cleaning and linen allowance per stay.</p>
+</div>
+
+<div class="card">
+<h3>Year 1: how it builds</h3>
+<p class="lead">A new listing starts with no reviews. The three phases below are realistic averages — the seasons move individual months up and down. The ramp is already baked into the Year 1 total above.</p>
+<div class="phases">
+  <div class="phase"><b>Phase 1 · Months 1–3</b><div class="r">First reviews building</div><div class="n">£1,562–£1,679/mo net</div>Expect slightly lower bookings while the first 10 reviews come in.</div>
+  <div class="phase"><b>Phase 2 · Months 4–8</b><div class="r">Gaining traction</div><div class="n">£1,708–£2,299/mo net</div>Around 10 reviews unlocks higher visibility and closer to full rate.</div>
+  <div class="phase"><b>Phase 3 · Months 9–12</b><div class="r">Approaching market average</div><div class="n">£1,526–£2,070/mo net</div>Season-driven variation; the December peak offsets the quieter November.</div>
+</div>
+</div>
+
+<div class="card">
+<h3>Month by month</h3>
+<p class="lead">Net to you each month. Light bars are Year 1 (80%), dark bars are Year 2+. The dashed red line is your current long-let net of approximately £1,010/month.</p>
+<div class="chart">
+  <div class="plot">
+    <!-- Jan -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 low" style="height:117px" title="Jan Y1 net: £1,679"></div>
+      <div class="bar y2 low" style="height:117px" title="Jan Y2 net: £2,099"></div>
+    </div><div class="blab">Jan</div></div>
+    <!-- Feb -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 low" style="height:109px" title="Feb Y1 net: £1,562"></div>
+      <div class="bar y2 low" style="height:109px" title="Feb Y2 net: £1,952"></div>
+    </div><div class="blab">Feb</div></div>
+    <!-- Mar -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 low" style="height:112px" title="Mar Y1 net: £1,614"></div>
+      <div class="bar y2 low" style="height:112px" title="Mar Y2 net: £2,018"></div>
+    </div><div class="blab">Mar</div></div>
+    <!-- Apr -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 shoulder" style="height:119px" title="Apr Y1 net: £1,708"></div>
+      <div class="bar y2 shoulder" style="height:119px" title="Apr Y2 net: £2,135"></div>
+    </div><div class="blab">Apr</div></div>
+    <!-- May -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 shoulder" style="height:129px" title="May Y1 net: £1,855"></div>
+      <div class="bar y2 shoulder" style="height:129px" title="May Y2 net: £2,319"></div>
+    </div><div class="blab">May</div></div>
+    <!-- Jun -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 shoulder" style="height:129px" title="Jun Y1 net: £1,850"></div>
+      <div class="bar y2 shoulder" style="height:129px" title="Jun Y2 net: £2,313"></div>
+    </div><div class="blab">Jun</div></div>
+    <!-- Jul -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 peak" style="height:160px" title="Jul Y1 net: £2,299"></div>
+      <div class="bar y2 peak" style="height:160px" title="Jul Y2 net: £2,874"></div>
+    </div><div class="blab">Jul</div></div>
+    <!-- Aug -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 peak" style="height:149px" title="Aug Y1 net: £2,134"></div>
+      <div class="bar y2 peak" style="height:149px" title="Aug Y2 net: £2,667"></div>
+    </div><div class="blab">Aug</div></div>
+    <!-- Sep -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 peak" style="height:141px" title="Sep Y1 net: £2,025"></div>
+      <div class="bar y2 peak" style="height:141px" title="Sep Y2 net: £2,531"></div>
+    </div><div class="blab">Sep</div></div>
+    <!-- Oct -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 shoulder" style="height:138px" title="Oct Y1 net: £1,978"></div>
+      <div class="bar y2 shoulder" style="height:138px" title="Oct Y2 net: £2,472"></div>
+    </div><div class="blab">Oct</div></div>
+    <!-- Nov -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 low" style="height:106px" title="Nov Y1 net: £1,526"></div>
+      <div class="bar y2 low" style="height:106px" title="Nov Y2 net: £1,907"></div>
+    </div><div class="blab">Nov</div></div>
+    <!-- Dec -->
+    <div class="bcol"><div class="bpair">
+      <div class="bar y1 peak" style="height:144px" title="Dec Y1 net: £2,070"></div>
+      <div class="bar y2 peak" style="height:144px" title="Dec Y2 net: £2,588"></div>
+    </div><div class="blab">Dec</div></div>
+    <!-- Long-let reference line at 70px from bottom -->
+    <div class="ltl" style="bottom:70px"><span>Long-let net ~£1,010/mo</span></div>
+  </div>
+</div>
+<div class="legend">
+  <span><i style="background:#2a3f26"></i>Peak (Jul, Aug, Sep, Dec)</span>
+  <span><i style="background:#5d8156"></i>Shoulder (Apr, May, Jun, Oct)</span>
+  <span><i style="background:#a9c5a2"></i>Low (Jan, Feb, Mar, Nov)</span>
+  <span style="color:#c0392b">— Long-let net</span>
+</div>
+<div class="tblwrap"><table>
+<tr><th>Month</th><th>Y1 Net</th><th>Y2 Net</th><th>Avg Rate</th><th>Season</th></tr>
+<tr><td><strong>Jan</strong></td><td>£1,679</td><td><strong>£2,099</strong></td><td>£262</td><td><span class="badge b-low">Low</span></td></tr>
+<tr><td><strong>Feb</strong></td><td>£1,562</td><td><strong>£1,952</strong></td><td>£262</td><td><span class="badge b-low">Low</span></td></tr>
+<tr><td><strong>Mar</strong></td><td>£1,614</td><td><strong>£2,018</strong></td><td>£262</td><td><span class="badge b-low">Low</span></td></tr>
+<tr><td><strong>Apr</strong></td><td>£1,708</td><td><strong>£2,135</strong></td><td>£262</td><td><span class="badge b-sh">Shoulder</span></td></tr>
+<tr><td><strong>May</strong></td><td>£1,855</td><td><strong>£2,319</strong></td><td>£262</td><td><span class="badge b-sh">Shoulder</span></td></tr>
+<tr><td><strong>Jun</strong></td><td>£1,850</td><td><strong>£2,313</strong></td><td>£262</td><td><span class="badge b-sh">Shoulder</span></td></tr>
+<tr><td><strong>Jul</strong></td><td>£2,299</td><td><strong>£2,874</strong></td><td>£262</td><td><span class="badge b-peak">Peak</span></td></tr>
+<tr><td><strong>Aug</strong></td><td>£2,134</td><td><strong>£2,667</strong></td><td>£262</td><td><span class="badge b-peak">Peak</span></td></tr>
+<tr><td><strong>Sep</strong></td><td>£2,025</td><td><strong>£2,531</strong></td><td>£262</td><td><span class="badge b-peak">Peak</span></td></tr>
+<tr><td><strong>Oct</strong></td><td>£1,978</td><td><strong>£2,472</strong></td><td>£262</td><td><span class="badge b-sh">Shoulder</span></td></tr>
+<tr><td><strong>Nov</strong></td><td>£1,526</td><td><strong>£1,907</strong></td><td>£262</td><td><span class="badge b-low">Low</span></td></tr>
+<tr><td><strong>Dec</strong></td><td>£2,070</td><td><strong>£2,588</strong></td><td>£262</td><td><span class="badge b-peak">Peak</span></td></tr>
+<tr class="tot"><td>Year</td><td>£22,293</td><td>£27,866</td><td>—</td><td>—</td></tr>
+</table></div>
+<p class="disc">Projections only — not a guarantee. These figures are based on comparable active listings within a 5km radius of 14 Glendon Road. Monthly net figures may differ from the annual total by a few pounds due to rounding. Gross revenue figures are not shown per month as the available source data is annual; net figures are the primary output.</p>
+</div>
+
+<div class="qblock" id="q1"><div class="q">How do these income projections compare to what you were expecting?</div>
+<button class="qbtn" onclick="answer(1,this,'Higher than I thought')">Higher than I thought</button>
+<button class="qbtn" onclick="answer(1,this,'About what I expected')">About what I expected</button>
+<button class="qbtn" onclick="answer(1,this,'I\'m not sure they\'re achievable')">I'm not sure they're achievable</button>
+</div>
+<div class="lockbar" id="lock2">🔒 Answer the question above to unlock Section 2: the opportunity</div>
+</section>
+
+<!-- SECTION 2 -->
+<section id="s2" class="hidden-sec">
+<div class="card">
+<div class="eyebrow">Section 2 of 4</div><h2>The opportunity</h2>
+<p class="lead">How the short let compares honestly with the long let, and how quickly the setup cost pays for itself. These are estimates, not financial advice.</p>
+<div class="tblwrap"><table class="cmp">
+<tr><th>Item</th><th>Long-Let (Agent)</th><th>Short-Let (Stayful)</th></tr>
+<tr><td>Annual gross income</td><td>£17,400</td><td>£53,589</td></tr>
+<tr><td>Fees, cleaning &amp; operating costs</td><td>~£5,282 (agent fees, voids, maintenance)</td><td>−£25,723</td></tr>
+<tr><td>Voids / vacancy</td><td>Possible void between tenants</td><td>Already allowed for (56% occupancy)</td></tr>
+<tr class="win"><td>Estimated net to you per year</td><td>~£12,118</td><td>£27,866</td></tr>
+</table></div>
+<div class="winbar"><b>+£15,748/year at full run rate</b><div>approximately £1,312/month more than your current long-let net. In Year 1 the gap is +£10,175/year (£848/month).</div></div>
+<p class="note">The long-let net of ~£12,118/year (£1,010/month) is an estimate based on your stated gross rent of £1,450/month after agent fees, void risk and maintenance allowance. These are estimates, not financial advice.</p>
+</div>
+
+<div class="card">
+<h3>When the setup pays for itself</h3>
+<div class="bebig">Month 6</div>
+<div class="bar-prog"><div style="width:50%"></div></div>
+<p class="lead">Total estimated setup cost is £4,510 (furnishing, photography, key safe and smart thermostat). Based on Year 1 monthly net averages, this is recovered by month 6 — even on the conservative ramp.</p>
+<div class="be">
+  <div class="bepill"><div class="bm">Mo 1</div><div class="bv">£1,679</div><div>cumulative £1,679</div></div>
+  <div class="bepill"><div class="bm">Mo 2</div><div class="bv">£1,562</div><div>cumulative £3,241</div></div>
+  <div class="bepill"><div class="bm">Mo 3</div><div class="bv">£1,614</div><div>cumulative £4,855</div></div>
+  <div class="bepill"><div class="bm">Mo 4</div><div class="bv">£1,708</div><div>cumulative £6,563</div></div>
+  <div class="bepill"><div class="bm">Mo 5</div><div class="bv">£1,855</div><div>cumulative £8,418</div></div>
+  <div class="bepill"><div class="bm">Mo 6</div><div class="bv">£1,850</div><div>cumulative £10,268</div></div>
+</div>
+<p class="note">Cost of delay: each week the property sits vacant in peak season costs approximately £664 in lost net income (peak weekly net). There is no current deadline — timing depends on when the tenants leave, expected around March 2027.</p>
+</div>
+
+<div class="card">
+<h3>What drives demand around Glendon Road, Derby</h3>
+<p class="lead">Based on what can be verified about Derby DE24 and the surrounding area.</p>
+<div class="drivers">
+  <div class="drv"><div class="ic">🏥</div><b>Royal Derby Hospital</b><p>One of the largest acute hospitals in the East Midlands, approximately 4km from the property. Visiting medical professionals, contractors and patient families regularly need short-term accommodation nearby.</p></div>
+  <div class="drv"><div class="ic">🚉</div><b>Peartree Railway Station</b><p>Approximately 2.95km away, with rail links into Derby city centre and beyond. Good transport connectivity is a consistent booking driver for both business and leisure guests.</p></div>
+  <div class="drv"><div class="ic">🎓</div><b>University of Derby</b><p>Generates demand from visiting academics, parents of students and short-course attendees. Education-related demand tends to be steady and spread across the academic year.</p></div>
+  <div class="drv"><div class="ic">🏗️</div><b>Corporate &amp; contractor demand</b><p>Derby has a strong industrial and manufacturing base including Rolls-Royce aero-engine operations and Toyota. Contractors on short-term placements are a reliable source of weekday bookings for well-located houses.</p></div>
+</div>
+<div class="callout">The comparable data shows an average of 78 reviews per listing nearby — which Zac considers not overly competitive (over 100 would be a concern). The listing will be tailored to highlight transport links, hospital proximity and space for contractor groups.</div>
+</div>
+
+<div class="qblock" id="q2"><div class="q">What's your current thinking on the long-let alternative?</div>
+<button class="qbtn" onclick="answer(2,this,'Short-let clearly makes more sense')">Short-let clearly makes more sense</button>
+<button class="qbtn" onclick="answer(2,this,'Still weighing it up')">Still weighing it up</button>
+<button class="qbtn" onclick="answer(2,this,'I\'d rather keep it as a long-let')">I'd rather keep it as a long-let</button>
+</div>
+<div class="lockbar" id="lock3">🔒 Answer the question above to unlock Section 3: how it works and proof</div>
+</section>
+
+<!-- SECTION 3 -->
+<section id="s3" class="hidden-sec">
+<div class="card">
+<div class="eyebrow">Section 3 of 4</div><h2>How it works and proof</h2>
+<p class="lead">Real results from Stayful-managed properties, what we handle end-to-end, and how you stay informed from 50–60 miles away.</p>
+<h3>Real Stayful portfolio results — Jan–Dec 2025</h3>
+<div class="cs-wrap">
+  <div class="cs">
+    <div class="cs-top"><div><div class="cs-n">17 Park Crescent</div><div class="cs-l">York</div></div><span class="yr">Jan–Dec 2025</span></div>
+    <div class="cs-grid">
+      <div><span>Gross revenue</span><b>£54,687.85</b></div>
+      <div><span>Owner net</span><b>£34,726.79</b></div>
+      <div><span>Occupancy</span><b>73.9%</b></div>
+      <div><span>Avg daily rate</span><b>£186.51</b></div>
+      <div><span>Booked nights</span><b>270</b></div>
+    </div>
+    <a class="btn-sm" href="https://drive.google.com/file/d/1wBDU2RxrOw0di244IlBxZOWWlfu_ORHn/view" target="_blank" rel="noopener">View case study →</a>
+  </div>
+  <div class="cs">
+    <div class="cs-top"><div><div class="cs-n">7 Beechwood Mount</div><div class="cs-l">Burley, Leeds</div></div><span class="yr">Jan–Dec 2025</span></div>
+    <div class="cs-grid">
+      <div><span>Gross revenue</span><b>£40,664.90</b></div>
+      <div><span>Owner net</span><b>£25,781.55</b></div>
+      <div><span>Occupancy</span><b>50.4%</b></div>
+      <div><span>Avg daily rate</span><b>£201.37</b></div>
+      <div><span>Booked nights</span><b>184</b></div>
+    </div>
+    <a class="btn-sm" href="https://drive.google.com/file/d/1j7E50JvCz8r9G38p-pjnYJ8AIp_7bZX1/view" target="_blank" rel="noopener">View case study →</a>
+  </div>
+  <div class="cs">
+    <div class="cs-top"><div><div class="cs-n">803 Eastbank Tower</div><div class="cs-l">Manchester</div></div><span class="yr">Jan–Dec 2025</span></div>
+    <div class="cs-grid">
+      <div><span>Gross revenue</span><b>£56,920.99</b></div>
+      <div><span>Owner net</span><b>£35,917.14</b></div>
+      <div><span>Occupancy</span><b>68.7%</b></div>
+      <div><span>Avg daily rate</span><b>£211.56</b></div>
+      <div><span>Booked nights</span><b>251</b></div>
+    </div>
+    <a class="btn-sm" href="https://drive.google.com/file/d/14J1Zb8c79YLywOXEWpbXLPrRsXsOPcm8/view" target="_blank" rel="noopener">View case study →</a>
+  </div>
+  <div class="cs">
+    <div class="cs-top"><div><div class="cs-n">Museum Court</div><div class="cs-l">Lincoln</div></div><span class="yr">Jan–Dec 2025</span></div>
+    <div class="cs-grid">
+      <div><span>Gross revenue</span><b>£57,327.65</b></div>
+      <div><span>Owner net</span><b>£36,288.40</b></div>
+      <div><span>Occupancy</span><b>64.2%</b></div>
+      <div><span>Avg daily rate</span><b>£225.15</b></div>
+      <div><span>Booked nights</span><b>234</b></div>
+    </div>
+  </div>
+</div>
+<p class="disc">Actual Airbnb platform data Jan–Dec 2025. Past performance of other properties does not guarantee future results for your property.</p>
+</div>
+
+<div class="card">
+<h3>What Stayful handles — so you don't need to visit Derby</h3>
+<div class="icons">
+  <div class="ico"><div class="e">💬</div><div><b>Guest communication</b><span>All enquiries, check-ins and in-stay issues dealt with by Stayful</span></div></div>
+  <div class="ico"><div class="e">🧹</div><div><b>Cleaning &amp; linen</b><span>Coordinated every stay to Stayful's standard — cleaning fee is paid by the guest</span></div></div>
+  <div class="ico"><div class="e">📈</div><div><b>Dynamic pricing</b><span>Rates adjusted to the local Derby market every day</span></div></div>
+  <div class="ico"><div class="e">🛠️</div><div><b>Maintenance coordination</b><span>Arranged and managed; you're consulted for anything above £300/month</span></div></div>
+  <div class="ico"><div class="e">🔑</div><div><b>Key &amp; access</b><span>Self check-in via key safe — no need to travel to let guests in</span></div></div>
+  <div class="ico"><div class="e">📣</div><div><b>Remarketing</b><span>Repeat guests offered direct booking rates to reduce platform fees over time</span></div></div>
+  <div class="ico"><div class="e">📊</div><div><b>Monthly reporting</b><span>Income statement on the 1st, payout by the 5th</span></div></div>
+  <div class="ico"><div class="e">📸</div><div><b>Professional photography</b><span>Part of the setup process — to Airbnb listing spec</span></div></div>
+</div>
+<h3 style="margin-top:16px">Your only responsibilities</h3>
+<div class="chips">
+  <span class="chip">Utilities &amp; WiFi</span>
+  <span class="chip">Council tax</span>
+  <span class="chip">Smart thermostat (one-time ~£200)</span>
+  <span class="chip">Key safe (one-time ~£60)</span>
+  <span class="chip">Approving maintenance spend over £300/month</span>
+</div>
+<div class="plat"><span>Airbnb</span><span>Booking.com</span><span>Google Hotels</span><span>Direct Bookings</span></div>
+</div>
+
+<div class="card">
+<h3>🛡️ AirCover — protection on every Airbnb booking</h3>
+<p class="lead" style="margin-bottom:0">Every Airbnb booking is protected by AirCover: up to £2.5M damage protection, theft cover, pre and post photography, and claim management. Stayful manages all claims on your behalf — you don't deal with Airbnb directly. Security deposits and ID checks are taken before check-in details are released.</p>
+</div>
+
+<div class="card">
+<h3>How you stay in the loop from wherever you are</h3>
+<div class="touch">
+  <div><b>💬 Slack channel</b>One thread for all communication with Stayful — no need to phone around or visit the property.</div>
+  <div><b>📅 Booking calendar</b>See every booking, platform and payout in real time, and block dates any time.</div>
+  <div><b>🧾 Monthly statement</b>Sent on the 1st of every month with payout by the 5th.</div>
+  <div><b>🎥 Quarterly review</b>A video call every three months on performance and any changes.</div>
+</div>
+</div>
+
+<div class="card">
+<h3>See for yourself</h3>
+<div class="links3">
+  <a href="https://www.airbnb.co.uk/users/profile/1465927855339112491?previous_page_name=PdpHomeMarketplace" target="_blank" rel="noopener"><b>Airbnb Reviews →</b><span>Read what guests and owners say about Stayful on Airbnb</span></a>
+  <a href="https://share.google/yZ1HexwdVAmlM8TOo" target="_blank" rel="noopener"><b>Google Reviews →</b><span>Stayful's verified Google reviews from owners and guests</span></a>
+  <a href="https://drive.google.com/file/d/1Ja1yEDno_nS-te7y9qh-UcaaHLt0enPR/view" target="_blank" rel="noopener"><b>Monthly Income Statement →</b><span>See the exact statement format owners receive on the 1st of every month</span></a>
+</div>
+</div>
+
+<div class="qblock" id="q3"><div class="q">What feels like your biggest open question right now?</div>
+<button class="qbtn" onclick="answer(3,this,'Whether the income is really achievable')">Whether the income is really achievable</button>
+<button class="qbtn" onclick="answer(3,this,'How guest damage and problems are handled')">How guest damage and problems are handled</button>
+<button class="qbtn" onclick="answer(3,this,'The setup cost and process')">The setup cost and process</button>
+<button class="qbtn" onclick="answer(3,this,'The commitment and contract terms')">The commitment and contract terms</button>
+</div>
+<div class="lockbar" id="lock4">🔒 Answer the question above to unlock Section 4: your plan and next steps</div>
+</section>
+
+<!-- SECTION 4 -->
+<section id="s4" class="hidden-sec">
+<div class="card">
+<div class="eyebrow">Section 4 of 4</div><h2>Your plan and next steps</h2>
+<p class="lead">The management agreement, your questions answered honestly, and the timeline to being live once the property is vacant.</p>
+<h3>Management agreement</h3>
+<p class="lead">Read it through at your own pace. If you're happy, sign and return and Stayful will book the kick-off call. No pressure to rush — the plan is to touch base at end of January 2027 once you know the tenants' situation.</p>
+<a class="cta" href="https://drive.google.com/file/d/1ct_Br_7XR69s6beyFfqHSnSPoRouKkG6/view?usp=sharing" target="_blank" rel="noopener">Read Agreement</a>
+<a class="cta alt" href="https://www.loom.com/share/50756d81baf4426987cb5300ecbee951" target="_blank" rel="noopener">Watch Walkthrough Video</a>
+</div>
+
+<div class="card">
+<h3>Your questions, answered honestly</h3>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>I'm 50–60 miles away and can't supervise the cleaners — how does Stayful handle that?</span><i>+</i></button><div class="faq-a"><p>Stayful coordinates all cleaning in-house. The cleaners are on a known framework with a track record against Stayful's standards. Critically, Stayful's fee is a percentage of your revenue — so if cleaning standards slip and reviews drop, Stayful earns less too. That alignment means it's genuinely in Stayful's interest to keep the property spotless, without you needing to travel to Derby to check. You'll see before and after photos on the booking calendar and can flag anything you notice.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>The traditional rental gives me certainty — what's the honest worst case if Airbnb projections aren't hit?</span><i>+</i></button><div class="faq-a"><p>The worst monthly net in the projections is around £1,526 (November). Once you factor in roughly £500/month in bills, your net obligation in any month is around £1,200 (mortgage + bills). Even in the quietest projected month, you would still be ahead of that. That said, early months involve a ramp-up while reviews build, and an individual month could come in below the model — particularly in months 1–3. The sensible approach is to hold a small cash buffer in year one so a slow month does not create pressure on the mortgage.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>Are the income projections real or just made-up numbers?</span><i>+</i></button><div class="faq-a"><p>They're based on a weighted average of comparable active Airbnb listings within a 5km radius of 14 Glendon Road — same number of bedrooms, similar location. It's not guaranteed, but it's as close to real-world evidence as you can get before going live. The figures will be refined once Stayful can review photos of the actual property.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>Do short-term lets need to meet EPC requirements?</span><i>+</i></button><div class="faq-a"><p>As of now, the EPC C requirement that applies to new long-term tenancies from 2030 does not apply to short-term lets. There is no current legal requirement to upgrade to EPC C for an Airbnb property. Regulations could change in future, but switching to short-let removes the immediate pressure — and the £18,000 cladding quote you've been given does not apply in this scenario.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>What is the demand actually like for Airbnb in Derby — is it comparable to bigger cities?</span><i>+</i></button><div class="faq-a"><p>Derby is not London, but Stayful has managed in similar-sized cities and finds that 3–4 bed houses near hospitals and industrial employers perform consistently. The comparable data shows an average of 78 reviews per listing nearby — which Zac considers not overly competitive (over 100 would be a concern). Royal Derby Hospital and Rolls-Royce / Toyota contractor demand provide a steady weekday booking base that is not dependent on leisure tourism alone.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>I haven't served notice on my tenants and don't want to — does this delay things?</span><i>+</i></button><div class="faq-a"><p>You don't need to rush. The plan discussed on the call is for Stayful to touch base at end of January 2027, review the situation, and move into setup and listing once the property is actually vacant — likely around March 2027. There is no urgency to push the tenants out, and no penalty for moving slowly.</p></div></div>
+
+<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>What does furnishing the property actually cost and involve?</span><i>+</i></button><div class="faq-a"><p>The property is already semi-furnished with bedroom cupboards and a fitted kitchen and bathroom. You estimated £2,000–£3,000 would cover what's missing. Stayful will review the photos on The House Agent listing and can then produce a proper itemised setup estimate. If Stayful handles the setup, it's done to Airbnb spec — beds, bedding, kitchen pack, TV, photography — so the property is ready to list as soon as the work is done.</p></div></div>
+
+</div>
+
+<div class="urg">
+<h2>Why July matters if you want to maximise Year 1</h2>
+<p style="opacity:.92;font-size:14px">There is no offer deadline or pressure here. This is simply the practical timing: the sooner the property is live, the more of the summer peak it captures.</p>
+<div class="urg-grid">
+  <div><b>£2,874</b><span>Projected net in July — the highest month at full run rate</span></div>
+  <div><b>~£664</b><span>Approximate weekly net lost for each week of delay in peak season</span></div>
+  <div><b>End of Jan 2027</b><span>Planned Stayful check-in call to review tenant situation</span></div>
+  <div><b>~March 2027</b><span>Likely vacancy date and target go-live window</span></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Setup timeline (target dates are estimates from today)</h3>
+<div class="tl">
+  <div class="st" data-n="1"><div><b>End-of-January check-in call</b><span>Stayful contacts Jagjit in late January 2027 to confirm tenant situation and next steps.</span></div></div>
+  <div class="st" data-n="2"><div><b>Sign the management agreement</b><span>Once the vacancy timeline is clear — aim for February 2027 to leave comfortable setup time.</span></div></div>
+  <div class="st" data-n="3"><div><b>Furnishing &amp; setup — 2–4 weeks</b><span>Once the property is vacant (~March 2027). Stayful reviews the property and produces an itemised furnishing estimate. Property prepared to Airbnb spec.</span></div></div>
+  <div class="st" data-n="4"><div><b>Smart thermostat &amp; key safe — 1 day</b><span>Smart thermostat (~£200 one-time) and key safe (~£60 one-time) installed during setup.</span></div></div>
+  <div class="st" data-n="5"><div><b>Professional photography — half day + editing</b><span>Taken once the property is fully furnished and styled.</span></div></div>
+  <div class="st" data-n="6"><div><b>Listing goes live</b><span>Targeted for late March / early April 2027, in time to capture the spring shoulder and summer peak.</span></div></div>
+  <div class="st mute" data-n="7"><div><b>First booking target</b><span>April 2027 — first bookings typically arrive within 72 hours of listing going live.</span></div></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Documents Stayful committed to send you</h3>
+<div class="docs">
+  <div class="doc"><div style="font-size:22px">📊</div><b>Income projections &amp; action plan</b><span>Full 12-month net income forecast and ramp-up explanation — this document, sent within 15–20 minutes of the call.</span></div>
+  <div class="doc"><div style="font-size:22px">📋</div><b>Case studies</b><span>Real examples from Stayful-managed properties including guest reviews from Airbnb, Booking.com and Google.</span></div>
+  <div class="doc"><div style="font-size:22px">🛋️</div><b>Setup guide / furnishing checklist</b><span>Airbnb-spec furnishing checklist so you know exactly what the property needs to be guest-ready.</span></div>
+</div>
+</div>
+
+<div class="qblock" id="q4"><div class="q">Where are you in your thinking?</div>
+<button class="qbtn" onclick="answer(4,this,'Ready to sign the agreement')">Ready to sign the agreement</button>
+<button class="qbtn" onclick="answer(4,this,'Nearly there — just a couple of questions')">Nearly there — just a couple of questions</button>
+<button class="qbtn" onclick="answer(4,this,'Need more time to think this over')">Need more time to think this over</button>
+</div>
+<div class="thanks" id="thanks">Thanks Jagjit — Zac will be in touch shortly. The agreement is above whenever you're ready.</div>
+</section>
+
+<footer>
+<div><b>Stayful</b> · Prepared for Jagjit Singh Ubhi · 11 December 2026</div>
+<div><a href="https://www.stayful.co.uk" style="color:#5d8156">stayful.co.uk</a> · zac@stayful.co.uk</div>
+<div style="margin-top:6px">Figures are projections — not guaranteed.</div>
+</footer>
+</div>
+
+<a id="lucy" href="https://lucy.stayful.co.uk/" target="_blank" rel="noopener">💬 Speak to Lucy</a>
+<button id="vo" onclick="voToggle()"><span id="voicon">▶</span><span id="volab">Listen</span></button>
+
+<script>
+const ITEM_ID = "13609023792";
+const WEBHOOK = "https://stayful.app.n8n.cloud/webhook/action-plan-session-end";
+let responses = [];
+
+function unlockSection(n) {
+  var s = document.getElementById('s' + n);
+  var l = document.getElementById('lock' + n);
+  if (l) l.style.display = 'none';
+  s.style.display = 'block';
+  s.classList.remove('hidden-sec');
+  setTimeout(function() { s.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 80);
+}
+
+function answer(n, btn, text) {
+  var blk = document.getElementById('q' + n);
+  if (blk.classList.contains('done')) return;
+  blk.classList.add('done');
+  btn.classList.add('sel');
+  responses.push('S' + n + ': ' + text);
+  try {
+    fetch(WEBHOOK, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({item_id: ITEM_ID, responses: responses, timestamp: new Date().toISOString()})
+    }).catch(function() {});
+  } catch(e) {}
+  if (n < 4) {
+    unlockSection(n + 1);
+  } else {
+    var t = document.getElementById('thanks');
+    t.style.display = 'block';
+    t.scrollIntoView({behavior: 'smooth', block: 'center'});
+  }
+}
+
+function toggleFaq(b) {
+  var f = b.parentElement;
+  var was = f.classList.contains('open');
+  document.querySelectorAll('.faq.open').forEach(function(x) {
+    x.classList.remove('open');
+    x.querySelector('i').textContent = '+';
+  });
+  if (!was) {
+    f.classList.add('open');
+    b.querySelector('i').textContent = '–';
+  }
+}
+
+var VO = [
+  "Hi Jagjit. This is your personal income action plan, prepared by Zac at Stayful, following your call on the 11th of December 2026. It covers your four-bedroom house at 14 Glendon Road in Derby, everything we discussed on the call, in four short sections.",
+  "The income projection for the property is around twenty seven thousand eight hundred and sixty six pounds a year after all costs at full run rate — that is approximately two thousand three hundred and twenty two pounds a month. Because the listing is new, we plan on eighty percent in year one, giving you twenty two thousand two hundred and ninety three pounds — averaging one thousand eight hundred and fifty eight pounds a month.",
+  "Compared with your current long-let net of approximately one thousand and ten pounds a month, the short let averages eight hundred and forty eight pounds more per month in year one and one thousand three hundred and twelve pounds more per month at full year two run rate. Even in the quietest projected month — November at one thousand five hundred and twenty six pounds — you are still ahead of your combined mortgage and bills obligation of roughly twelve hundred pounds a month.",
+  "The estimated setup cost is four thousand five hundred and ten pounds, covering furnishing, photography, smart thermostat and key safe. Based on the year one monthly net figures, this is recovered by month six.",
+  "Four things drive demand around Glendon Road. Royal Derby Hospital, approximately four kilometres away, generates consistent bookings from medical professionals and patient families. Peartree railway station provides transport links into Derby city centre. The University of Derby brings visiting academics and student families. And Derby's strong industrial base — including Rolls-Royce and Toyota — means reliable weekday contractor bookings.",
+  "Here are four real Stayful results from January to December twenty twenty five. Seventeen Park Crescent in York: owner net thirty four thousand seven hundred and twenty six pounds. Seven Beechwood Mount in Leeds: owner net twenty five thousand seven hundred and eighty one pounds. Eight-oh-three Eastbank Tower in Manchester: owner net thirty five thousand nine hundred and seventeen pounds. And Museum Court in Lincoln: owner net thirty six thousand two hundred and eighty eight pounds. Past performance of these properties does not guarantee your result.",
+  "Stayful handles all guest communication, cleaning coordination, dynamic pricing, maintenance, key and access, remarketing and monthly reporting. You are responsible for utilities, WiFi, council tax, a smart thermostat at around two hundred pounds and a key safe at around sixty pounds. You do not need to visit Derby.",
+  "Every Airbnb booking is protected by AirCover — up to two and a half million pounds in damage protection. Stayful manages all claims on your behalf.",
+  "There is no offer deadline on this plan and no urgency to rush the tenants. The plan is for Stayful to call you at the end of January twenty twenty seven, confirm the tenant situation, and move into setup once the property is vacant — targeted around March twenty twenty seven, in time to capture the summer peak.",
+  "There is no next call booked at this stage. Read through the agreement using the link in section four, and email Zac any questions. He will be in touch at the end of January as agreed."
+];
+
+var voIdx = 0, voPlaying = false;
+
+function voLabel() {
+  document.getElementById('volab').textContent = voPlaying
+    ? (voIdx + 1) + ' / ' + VO.length
+    : (voIdx > 0 ? 'Resume ' + (voIdx + 1) + ' / ' + VO.length : 'Listen');
+  document.getElementById('voicon').textContent = voPlaying ? '❚❚' : '▶';
+}
+
+function voSpeak() {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  if (voIdx >= VO.length) { voIdx = 0; voPlaying = false; voLabel(); return; }
+  var u = new SpeechSynthesisUtterance(VO[voIdx]);
+  u.lang = 'en-GB'; u.rate = 1;
+  u.onend = function() { if (voPlaying) { voIdx++; voSpeak(); } };
+  voLabel();
+  window.speechSynthesis.speak(u);
+}
+
+function voToggle() {
+  if (!('speechSynthesis' in window)) return;
+  if (voPlaying) {
+    voPlaying = false;
+    window.speechSynthesis.cancel();
+    voLabel();
+  } else {
+    voPlaying = true;
+    voSpeak();
+  }
+}
+</script>
+</body></html>
